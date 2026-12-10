@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const A = "/assets";
+const A = "assets";
 
 const visaRows = [
   {
