@@ -1,0 +1,10 @@
+{
+  "description": "Presents information and features in a clear, accessible web page, helping visitors quickly find what they need.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
